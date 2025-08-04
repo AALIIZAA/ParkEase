@@ -1,0 +1,76 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Spot - ParkEase</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+   
+</head>
+<body>
+
+<header class="main-header">
+    <nav class="navbar">
+        <a href="{% url 'dashboard:booking' %}" class="logo-link"><div class="logo">ParkEase</div></a>
+        <ul class="nav-links">
+            <li><a href="{% url 'logout' %}">Logout</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    {% if messages %}
+    <div class="messages" style="text-align:center;">
+        {% for message in messages %}
+        <p class="message {% if message.tags %}{{ message.tags }}{% endif %}">{{ message }}</p>
+        {% endfor %}
+    </div>
+    {% endif %}
+
+    <section class="page-header">
+        <h1>Book Your Parking</h1>
+        <p>Available Slots: {{ available_slots|length }}</p>
+        <p style="text-align: center; margin-top: 1rem;">Please fill out the form below to book your slot.</p>
+    </section>
+
+    <section class="form-section" style="text-align: center; margin: 2rem auto;">
+        {% if available_slots %}
+        <form method="POST" action="{% url 'dashboard:booking' %}">
+            {% csrf_token %}
+
+            <label for="slot-id">Select Slot:</label>
+            <select name="slot_id" id="slot-id" required>
+                <option value="">-- Select Slot --</option>
+                {% for slot in available_slots %}
+                <option value="{{ slot.id }}">{{ slot.slot_number }}</option>
+                {% endfor %}
+            </select><br><br>
+
+            <label for="customer_name">Full Name:</label><br>
+            <input type="text" name="customer_name" id="customer_name" required><br><br>
+
+            <label for="customer_phone">Phone Number:</label><br>
+            <input type="text" name="customer_phone" id="customer_phone" required><br><br>
+
+            <label for="vehicle_number">Vehicle Number:</label><br>
+            <input type="text" name="vehicle_number" id="vehicle_number" required><br><br>
+
+            <button type="submit">Book Slot</button>
+        </form>
+        {% else %}
+        <p style="color: red;">No available slots at the moment. Please try again later.</p>
+        {% endif %}
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-content">
+        <p>© 2025 ParkEase. All Rights Reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>

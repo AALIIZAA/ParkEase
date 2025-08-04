@@ -1,0 +1,52 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>User Dashboard - ParkEase</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}" />
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <header class="main-header">
+        <nav class="navbar">
+            <a href="{% url 'dashboard:index' %}" class="logo-link">
+                <div class="logo">ParkEase</div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="{% url 'dashboard:logout' %}" class="login-btn">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>User Dashboard</h1>
+        </section>
+
+        <section class="dashboard-section">
+            <div class="dashboard-grid">
+                <!-- Live View Link -->
+                <a href="{% url 'dashboard:live_view' %}" class="dashboard-box">
+                    <h2>Live-View</h2>
+                    <p>Access live camera feeds of parking locations.</p>
+                </a>
+
+                <!-- Booking Link -->
+                <a href="{% url 'dashboard:booking' %}" class="dashboard-box">
+                    <h2>Book a Spot</h2>
+                    <p>Find and reserve your parking spot now.</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2025 ParkEase. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

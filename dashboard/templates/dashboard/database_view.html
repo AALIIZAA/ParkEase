@@ -1,0 +1,72 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Database View - ParkEase</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo-link"><div class="logo">ParkEase</div></a>
+                
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Parking Status Database</h1>
+        </section>
+
+        <!-- The Database Table lives on this page now -->
+        <section class="database-section">
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Spot #</th>
+                            <th>Status</th>
+                            <th>Booked By</th>
+                            <th>Contact Details</th>
+                        </tr>
+                    </thead>
+                    <tbody><tbody>
+    {% for slot in slots %}
+        <tr>
+            <td>{{ slot.slot_number }}</td>
+            <td class="status-{{ slot.status }}">
+                {{ slot.status|capfirst }}
+            </td>
+            {% if slot.status == 'available' %}
+                <td colspan="2">Vacant</td>
+            {% else %}
+                <td>{{ slot.customer_fullname }}</td>
+                <td>{{ slot.customer_phone }}</td>
+            {% endif %}
+        </tr>
+    {% empty %}
+        <tr>
+            <td colspan="4">No parking slots found.</td>
+        </tr>
+    {% endfor %}
+</tbody>
+
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2025 ParkEase. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

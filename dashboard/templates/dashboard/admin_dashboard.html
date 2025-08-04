@@ -1,0 +1,64 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - ParkEase</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo-link"><div class="logo">ParkEase</div></a>
+            <ul class="nav-links">
+                <a href="{% url 'dashboard:logout' %}">Logout</a>
+
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Admin Dashboard</h1>
+        </section>
+
+        <!-- THIS IS THE NEW 3-BOX GRID LAYOUT -->
+        <section class="dashboard-section">
+            <div class="dashboard-grid">
+
+                <!-- Box 1: Live-View (Same as before) -->
+                
+                <a href="{% url 'dashboard:live_view' %}" class="dashboard-box">
+
+                    <h2>Live-View</h2>
+                    <p>Access live camera feeds of parking locations.</p>
+                 </a>
+
+                <!-- Box 2: Book a Spot (Same as before) -->
+                <a href="{% url 'dashboard:booking_admin' %}" class="dashboard-box">
+
+                    <h2>Book a Spot</h2>
+                    <p>Find and reserve a parking spot now.</p>
+                </a>
+
+                <!-- Box 3: The New Database Box -->
+                <a href="{% url 'dashboard:database_view' %}" class="dashboard-box">
+
+                    <h2>Booked View</h2>
+                    <p>Check the status of all parking spots.</p>
+                </a>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2025 ParkEase. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

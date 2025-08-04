@@ -1,0 +1,77 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ParkEase - Intelligent Parking Solutions</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="logo">ParkEase</div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About</a></li>
+                <!-- UPDATED LINK -->
+                 <a href="{% url 'dashboard:contact' %}">Contact</a>
+                <!-- UPDATED LINK -->
+                <li><a href="{% url 'dashboard:login' %}" > Login/SignUp</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1>Intelligent Parking for a Smarter City</h1>
+                <p>Find and book for parking seamlessly with our smart solutions.</p>
+                <a href="#features" class="cta-button">Learn More</a>
+            </div>
+        </section>
+
+        <section id="features" class="features-section">
+            <h2>Why Choose ParkEase?</h2>
+            <!-- UPDATED GRID: Only two features now -->
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="{% static 'images/icon-map.jpg' %}" alt="Real-time Availability Icon">
+                    </div>
+                    <h3>Real-Time Availability</h3>
+                    <p>View live parking availability on our interactive map.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="{% static 'images/icon-booking.jpg' %}" alt="Effortless Booking Icon">
+                    </div>
+                    <h3>Effortless Booking</h3>
+                    <p>Reserve your parking spot in advance with just a few clicks.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="about-content">
+                <h2>Pioneering the Future of Urban Mobility</h2>
+                <p>ParkEase was founded with a mission to revolutionize the urban parking experience. Our cutting-edge technology and commitment to innovation are driving the development of smarter, more efficient cities.</p>
+            </div>
+            <div class="about-image">
+                <img src="{% static 'images/about-image.jpg' %}" alt="Modern city skyline">
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2025 ParkEase. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

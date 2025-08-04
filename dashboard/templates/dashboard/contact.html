@@ -1,0 +1,82 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Us - ParkEase</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <header class="main-header">
+        <nav class="navbar">
+            <a href="{% url 'dashboard:index' %}" class="logo-link"><div class="logo">ParkEase</div></a>
+            <ul class="nav-links">
+              <li><a href="{% url 'dashboard:index' %}#features">Features</a></li>
+              <li><a href="{% url 'dashboard:index' %}#about">About</a></li>
+              <li><a href="{% url 'dashboard:contact' %}">Contact</a></li>
+              <li><a href="{% url 'dashboard:login' %}" class="login-btn">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Meet the Team</h1>
+        </section>
+
+        <section class="team-section">
+            <div class="team-grid">
+                <div class="team-card">
+                    <img src="{% static 'images/team-member1.jpg' %}" alt="Team Member 1" />
+                    <h3>Chandani Sah</h3>
+                    <p class="email">
+                        <a href="mailto:chandani34comp2022@kcc.edu.np">chandani34comp2022@kcc.edu.np</a>
+                    </p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/chandani-sah-36a39a248" target="_blank">LinkedIn</a>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <img src="{% static 'images/images/team-member2.jpg' %}" alt="Team Member 2" />
+                    <h3>Elija Serma</h3>
+                    <p class="email">
+                        <a href="mailto:elija10comp2022@kcc.edu.np">elija10comp2022@kcc.edu.np</a>
+                    </p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/elija-serma-813721301" target="_blank">LinkedIn</a>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <img src="{% static 'images/images/team-member3.jpg' %}" alt="Team Member 3" />
+                    <h3>Agaman Sharma</h3>
+                    <p class="email">
+                        <a href="mailto:agaman34comp2022@kcc.edu.np">aagaman01comp2022@kcc.edu.np</a>
+                    </p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/aagaman-sharma-215407310" target="_blank">LinkedIn</a>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <img src="{% static 'images/images/team-member4.jpg' %}" alt="Team Member 4" />
+                    <h3>Achhyat Bidhi Wagle</h3>
+                    <p class="email">
+                        <a href="mailto:achhyat02comp2022@kcc.edu.np">achhyat02comp2022@kcc.edu.np</a>
+                    </p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/achhyat-wagle-257927345?" target="_blank">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2025 ParkEase. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

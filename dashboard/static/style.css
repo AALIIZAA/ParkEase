@@ -1,0 +1,776 @@
+/* General Body Styles */
+
+body {
+    font-family: 'Lato', sans-serif;
+    margin: 0;
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* Header and Navigation */
+
+.main-header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #003366;
+}
+
+.logo-link {
+    text-decoration: none;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #003366;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #4a90e2;
+}
+
+.login-btn {
+    background-color: #4a90e2;
+    color: #ffffff;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.login-btn:hover {
+    background-color: #003366;
+    color: #ffffff;
+}
+
+
+/* Hero Section */
+
+.hero-section {
+    background: linear-gradient(rgba(0, 51, 102, 0.7), rgba(0, 51, 102, 0.7)), url('images/hero-background.jpg') no-repeat center center/cover;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+}
+
+.hero-content h1 {
+    font-family: 'Roboto', sans-serif;
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.cta-button {
+    background-color: #4a90e2;
+    color: #ffffff;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.cta-button:hover {
+    background-color: #ffffff;
+    color: #003366;
+}
+
+
+/* Features Section */
+
+.features-section {
+    padding: 4rem 2rem;
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.features-section h2 {
+    font-family: 'Roboto', sans-serif;
+    font-size: 2.5rem;
+    color: #003366;
+    margin-bottom: 3rem;
+}
+
+
+/* MODIFIED for 2 cards to look better */
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 800px;
+    /* Constrains the grid width */
+    margin: 0 auto;
+    /* Centers the grid */
+}
+
+.feature-card {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.feature-icon img {
+    width: 60px;
+    margin-bottom: 1rem;
+}
+
+.feature-card h3 {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.5rem;
+    color: #003366;
+}
+
+
+/* About Section */
+
+.about-section {
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 4rem 2rem;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.about-content,
+.about-image {
+    flex: 1;
+    min-width: 300px;
+}
+
+.about-content h2 {
+    font-family: 'Roboto', sans-serif;
+    font-size: 2.5rem;
+    color: #003366;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+/* --- New Page Header Styles --- */
+
+.page-header {
+    text-align: center;
+    padding: 3rem 2rem;
+    background-color: #ffffff;
+}
+
+.page-header h1 {
+    font-family: 'Roboto', sans-serif;
+    font-size: 3rem;
+    color: #003366;
+    margin: 0;
+}
+
+
+/* --- New Contact Page Styles --- */
+
+.team-section {
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.team-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.team-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 3px solid #003366;
+}
+
+.team-card h3 {
+    margin: 0.5rem 0;
+    color: #003366;
+}
+
+.team-card .email {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+.team-card .social-links a {
+    color: #4a90e2;
+    margin: 0 0.5rem;
+    text-decoration: underline;
+}
+
+.team-card .social-links a:hover {
+    color: #003366;
+}
+
+
+/* --- New Login Page Styles --- */
+
+.login-page-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem 2rem;
+    min-height: 70vh;
+}
+
+.login-container {
+    background: #fff;
+    padding: 3rem;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+}
+
+.login-container h2 {
+    text-align: center;
+    color: #003366;
+    margin-bottom: 2rem;
+    font-family: 'Roboto', sans-serif;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #555;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+    /* Important */
+}
+
+.form-button {
+    width: 100%;
+    font-size: 1rem;
+}
+
+
+/* --- New styles for the Sign Up link on Login Page --- */
+
+.form-extra-links {
+    text-align: right;
+    /* Aligns the link to the right */
+    margin-bottom: 1.5rem;
+    /* Adds some nice space above the login button */
+}
+
+.signup-link {
+    color: #4a90e2;
+    /* The site's accent blue color */
+    text-decoration: none;
+    /* Removes the default underline */
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+    /* Smooth color change on hover */
+}
+
+.signup-link:hover {
+    color: #003366;
+    /* The site's primary dark blue color */
+    text-decoration: underline;
+    /* Adds an underline on hover */
+}
+
+
+/* --- New Dashboard Page Styles --- */
+
+.dashboard-section {
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.dashboard-box {
+    background: #fff;
+    color: #333;
+    padding: 3rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dashboard-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    color: #003366;
+}
+
+.dashboard-box h2 {
+    font-size: 2rem;
+    color: #003366;
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+
+/* Footer */
+
+.footer {
+    background-color: #003366;
+    color: #ffffff;
+    padding: 2rem;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* --- New Styles for Sign Up Page --- */
+
+
+/* Phone Number Input with Country Code */
+
+.phone-input-group {
+    display: flex;
+    align-items: center;
+}
+
+.country-code {
+    padding: 0.8rem;
+    background-color: #e9ecef;
+    border: 1px solid #ddd;
+    border-right: none;
+    border-radius: 5px 0 0 5px;
+    /* Rounded on the left side */
+    color: #555;
+}
+
+.phone-input-group input {
+    border-radius: 0 5px 5px 0 !important;
+    /* Rounded on the right side */
+}
+
+
+/* Password Field with Eye Icon */
+
+.password-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding-right: 2.5rem;
+    /* Make space for the icon */
+}
+
+.toggle-password {
+    position: absolute;
+    right: 1rem;
+    /* Position icon on the right */
+    cursor: pointer;
+    color: #888;
+    transition: color 0.3s ease;
+}
+
+.toggle-password:hover {
+    color: #333;
+}
+
+
+/* --- Admin Dashboard Table Styles --- */
+
+.database-section {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 2rem auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.database-section h2 {
+    text-align: center;
+    color: #003366;
+    margin-bottom: 2rem;
+    font-family: 'Roboto', sans-serif;
+}
+
+.table-container {
+    overflow-x: auto;
+    /* Makes the table scrollable on small screens */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    /* Removes space between table cell borders */
+    text-align: left;
+}
+
+th,
+td {
+    padding: 1rem;
+    border-bottom: 1px solid #ddd;
+}
+
+thead th {
+    background-color: #003366;
+    color: #ffffff;
+    font-family: 'Roboto', sans-serif;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f4f7f6;
+    /* Alternating row color for readability */
+}
+
+
+/* Status Cell Styling */
+
+.status-booked {
+    color: #D83A56;
+    /* A reddish color for booked */
+    font-weight: bold;
+}
+
+.status-vacant {
+    color: #28A745;
+    /* A greenish color for vacant */
+    font-weight: bold;
+    text-align: center;
+}
+
+
+/* --- Live View Video Page Styles --- */
+
+.video-section {
+    padding: 2rem;
+    max-width: 900px;
+    /* A good width for a video player */
+    margin: 2rem auto;
+}
+
+.video-container {
+    width: 100%;
+    background: #000;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    margin-bottom: 2rem;
+    /* This creates a 16:9 aspect ratio box for the video */
+    position: relative;
+    padding-top: 56.25%;
+}
+
+
+/* This is the placeholder where your video will go */
+
+.video-placeholder {
+    /* This makes the placeholder fill the container perfectly */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #888;
+    font-family: 'Roboto', sans-serif;
+}
+
+.video-placeholder .placeholder-icon {
+    margin-bottom: 1rem;
+    color: #666;
+}
+
+.video-description {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+.video-description h3 {
+    color: #003366;
+    margin-top: 0;
+}
+
+
+/* --- Booking Page Layout Styles --- */
+
+.booking-layout {
+    display: flex;
+    flex-wrap: wrap;
+    /* Allows columns to stack on smaller screens */
+    gap: 2rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 2rem auto;
+}
+
+.booking-form-container,
+.parking-grid-container {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.booking-form-container {
+    flex: 1;
+    /* Takes up 1 part of the space */
+    min-width: 300px;
+}
+
+.parking-grid-container {
+    flex: 2;
+    /* Takes up 2 parts of the space, making it wider */
+    min-width: 400px;
+}
+
+.booking-form-container h3,
+.parking-grid-container h3 {
+    text-align: center;
+    color: #003366;
+    margin-top: 0;
+    margin-bottom: 2rem;
+    font-family: 'Roboto', sans-serif;
+}
+
+
+/* Make the selected spot input look disabled */
+
+#selected-spot {
+    background-color: #e9ecef;
+    cursor: not-allowed;
+}
+
+
+/* --- Interactive Parking Grid Styles --- */
+
+.parking-grid {
+    display: grid;
+    /* Creates 2 columns of equal width */
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.spot {
+    padding: 1.5rem;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: #fff;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    position: relative;
+    /* Needed for the checkmark */
+}
+
+.spot.booked {
+    background-color: #D83A56;
+    /* Red for booked */
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.spot.vacant {
+    background-color: #28A745;
+    /* Green for vacant */
+}
+
+.spot.vacant:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.spot.selected {
+    background-color: #4a90e2;
+    /* Blue for selected */
+    box-shadow: 0 0 0 4px #fff, 0 0 0 7px #4a90e2;
+    /* Double border effect */
+    transform: scale(1.05);
+}
+
+
+/* The checkmark using CSS pseudo-elements */
+
+.spot.selected::after {
+    content: '\2714';
+    /* Unicode for a checkmark symbol */
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    font-size: 1rem;
+    color: white;
+}
+
+
+/* Legend for colors */
+
+.legend {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    font-size: 0.9rem;
+}
+
+.legend-color {
+    width: 20px;
+    height: 20px;
+    border-radius: 4px;
+    margin-right: 0.5rem;
+    border: 1px solid #ddd;
+}
+
+.legend-color.booked {
+    background-color: #D83A56;
+}
+
+.legend-color.vacant {
+    background-color: #28A745;
+}
+
+.legend-color.selected {
+    background-color: #4a90e2;
+}
+
+
+/* Message styles */
+
+.messages {
+    list-style-type: none;
+    padding: 0;
+    margin: 1rem 0;
+    max-width: 500px;
+}
+
+.messages li {
+    padding: 12px 20px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.messages li.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.messages li.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.messages li.warning {
+    background-color: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeeba;
+}
+
+.message {
+            margin: 10px auto;
+            padding: 10px 15px;
+            border-radius: 6px;
+            width: fit-content;
+            font-weight: bold;
+        }
+.message.success { background-color: #e0f7e9; color: #2e7d32; border: 1px solid #2e7d32; }
+.message.error { background-color: #fdecea; color: #c62828; border: 1px solid #c62828; }
